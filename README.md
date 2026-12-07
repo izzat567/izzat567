@@ -1,124 +1,112 @@
-Hi 👋, I’m Izzat Ikhmal
+<div align="center">
 
-<h3 align="center">
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · izzat567</sub></p>
+<h1>Izzat Ikhmal</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>It will be worth it in the end...</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Selangor , Malaysia · Building at Kolej Vokasional Kuala Selangor</sub></p>
+<p><a href="https://github.com/izzat567">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/119829714?u=7b6a87c4027722d70ae0e5744b4e70403aa6b6a8&amp;v=4" width="180" alt="Izzat Ikhmal GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-Computer Science Undergraduate | Web & Software Developer
+<h2>What teams can evaluate quickly</h2>
 
-</h3>
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · PHP · CSS · Hack</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>5 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>31 contributions · 12 active days</p></td>
+</tr>
+</table>
 
-<p align="center">
+<p><sub>It will be worth it in the end...</sub></p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=22&duration=3000&pause=800&color=0A66C2&center=true&vCenter=true&width=650&lines=Computer+Science+Undergraduate;Web+%26+Software+Developer;Apple+Teacher+%7C+Swift+Developer;Exploring+AI+%26+Mobile+Development" />{=html}
+<h2>Proof at a glance</h2>
 
-</p>
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/izzatikhmal/">{=html}
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />{=html}
-</a>{=html} <a href="mailto:dedat58034@gmail.com">{=html}
-<img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />{=html}
-</a>{=html}
-
-</p>
-
-────────
-
-👨‍💻 About Me
-
-• 🎓 Pursuing Bachelor of Computer Science (Web Technology) with
-Honours at Universiti Tun Hussein Onn Malaysia (UTHM).
-• 🍎 Apple Teacher, Apple Associate & Apple Certified User.
-• 💻 Interested in Web Development, Software Engineering & Mobile
-Application Development.
-• 🚀 Exploring Swift, SwiftUI, PHP, Laravel, MySQL & AI
-Technologies.
-• 🎮 Experienced in game design, development and software project
-collaboration.
-• 🌱 Continuously improving my technical skills and building practical
-projects.
-
-────────
-
-🛠️ Tech Stack & Tools
-
-Programming Languages
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=html,css,js,php,java,python,swift" />{=html}
-
-</p>
-
-Frameworks & Technologies
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=laravel,mysql,firebase,flutter,react,git,github" />{=html}
-
-</p>
-
-Development Tools
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=vscode,visualstudio,idea,unity,figma" />{=html}
-
-</p>
-
-────────
-
-🚀 Featured Projects
-
-• 📊 SlipKu – Examination Result Slip Display System using PHP
-and MySQL.
-• 🏫 SEPADU – Institutional Management System with Laravel API,
-React Admin Dashboard and SwiftUI.
-• 🎮 SkyThief – Game development project focused on game design,
-gameplay and development.
-• 📱 Mobile Application Development – Exploring SwiftUI, Firebase
-and modern application interfaces.
-
-────────
-
-🏆 Achievements & Certifications
-
-• 🥇 1st Place – ICode Challenge (Python Advanced).
-• 🍎 Apple Teacher.
-• 🍎 Apple Associate & Apple Certified User.
-• 🤖 AI Fundamentals – IBM SkillsBuild.
-• 🗄️ MySQL Beyond Basic.
-• 🖥️ Server Installation & Configuration – ILP Selandar.
-• 💡 MBOT ICT Certified Technician.
-
-────────
-
-📊 GitHub Statistics
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>5</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>31</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>4</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
 <p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />{=html}
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="165" />{=html}
-
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=izzat567"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=izzat567&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F119829714%3Fu%3D7b6a87c4027722d70ae0e5744b4e70403aa6b6a8%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=izzat567&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F119829714%3Fu%3D7b6a87c4027722d70ae0e5744b4e70403aa6b6a8%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Izzat Ikhmal GitHub proof metrics" />
+</picture></a>
 </p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=izzat567&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F119829714%3Fu%3D7b6a87c4027722d70ae0e5744b4e70403aa6b6a8%26v%3D4&repos=izzat567%2FIDMSA%2Cizzat567%2FSlipKu&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=izzat567&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F119829714%3Fu%3D7b6a87c4027722d70ae0e5744b4e70403aa6b6a8%26v%3D4&repos=izzat567%2FIDMSA%2Cizzat567%2FSlipKu&v=recruiter-projects-1&mode=dark" width="100%" alt="Izzat Ikhmal selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/izzat567/IDMSA">IDMSA</a></h3>
+<p>IDMSA is a PHP-based web system for KV Kuala Selangor to manage dining hall operations efficiently, including meal schedules, user management, and com</p>
+<p><sub>Hack · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/izzat567/IDMSA">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/izzat567/SlipKu">SlipKu</a></h3><p>SlipKu is a web-based system designed to digitally display student examination result slips, developed for Sekolah Kebangsaan Rantau Panjang. This pro</p><p><sub>PHP · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
 
 <p align="center">
-
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />{=html}
-
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=izzat567&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F119829714%3Fu%3D7b6a87c4027722d70ae0e5744b4e70403aa6b6a8%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=izzat567&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F119829714%3Fu%3D7b6a87c4027722d70ae0e5744b4e70403aa6b6a8%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Izzat Ikhmal technology stack" />
+</picture>
 </p>
 
-────────
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>PHP</strong><br /><sub>47% of public code</sub></td>
+<td width="25%" align="center"><strong>CSS</strong><br /><sub>26% of public code</sub></td>
+<td width="25%" align="center"><strong>Hack</strong><br /><sub>24% of public code</sub></td>
+<td width="25%" align="center"><strong>JavaScript</strong><br /><sub>3% of public code</sub></td>
+</tr>
+</table>
 
-📫 Connect With Me
-
-• 📧 Email: dedat58034@gmail.com
-• 💼 LinkedIn:
-linkedin.com/in/izzatikhmal
+<h2>Consistency signal</h2>
 
 <p align="center">
-
-<i>{=html}“Building skills, creating solutions, and exploring new
-possibilities through technology.”</i>{=html}
-
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=izzat567&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F119829714%3Fu%3D7b6a87c4027722d70ae0e5744b4e70403aa6b6a8%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=izzat567&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F119829714%3Fu%3D7b6a87c4027722d70ae0e5744b4e70403aa6b6a8%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Izzat Ikhmal contribution activity" />
+</picture>
 </p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/izzat567">GitHub</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Izzat Ikhmal · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=izzat567">GitSkins</a></sub></p>
